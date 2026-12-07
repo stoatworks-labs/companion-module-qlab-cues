@@ -1,0 +1,31 @@
+{
+  "name": "companion-module-qlab-cues",
+  "version": "0.1.0",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "format": "prettier -w .",
+    "test": "node test/smoke.mjs",
+    "package": "companion-module-build"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stoatworks-labs/companion-module-qlab-cues.git"
+  },
+  "engines": {
+    "node": "^22.20"
+  },
+  "dependencies": {
+    "@companion-module/base": "~2.2.2",
+    "osc": "^2.4.4"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "^3.2.0",
+    "prettier": "^3.9.10"
+  },
+  "overrides": {
+    "ws": "^8.21.0",
+    "minimatch": "^11.0.1"
+  }
+}
