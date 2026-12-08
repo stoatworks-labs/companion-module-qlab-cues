@@ -6,7 +6,7 @@
   "scripts": {
     "format": "prettier -w .",
     "test": "node test/smoke.mjs",
-    "package": "companion-module-build"
+    "package": "node --import ./scripts/tar8-pipe.mjs node_modules/@companion-module/tools/dist/scripts/build-connection.js"
   },
   "license": "MIT",
   "repository": {
@@ -26,6 +26,7 @@
   },
   "overrides": {
     "ws": "^8.21.0",
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.1",
+    "tar": "^8.1.5"
   }
 }
