@@ -8,7 +8,7 @@ Presets tab, and they light up for what is running, loaded, armed and selected.
 The [README](../README.md) covers installing the module. This guide is about connecting it and
 knowing what the buttons mean.
 
-> **Before you rely on this:** released at v0.1.0, and **not yet run against a real QLab**. It
+> **Before you rely on this:** released at v0.1.1, and **not yet run against a real QLab**. It
 > was written during a live event with no QLab free to test on, and has only been checked
 > against an emulated one. Try it on a rehearsal machine first, following "First run" below.
 >

@@ -5,7 +5,7 @@
   "name": "qlab-cues",
   "shortname": "QLab Cues",
   "description": "Reads every cue list, folder and cue from a QLab workspace and builds select, load, arm and play presets for each one, with live feedback on what is running, loaded, armed and selected.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "repository": "git+https://github.com/stoatworks-labs/companion-module-qlab-cues.git",
   "bugs": "https://github.com/stoatworks-labs/companion-module-qlab-cues/issues",
