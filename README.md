@@ -22,12 +22,12 @@ by them.
 
 ## Download
 
-**[v0.1.0](https://github.com/stoatworks-labs/companion-module-qlab-cues/releases/tag/v0.1.0)**
+**[v0.1.1](https://github.com/stoatworks-labs/companion-module-qlab-cues/releases/tag/v0.1.1)**
 
 This release contains:
 
 - [`companion-module-qlab-cues-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-qlab-cues/releases/latest/download/companion-module-qlab-cues-pkg.tgz) — npm package, 58 KB
-- [`qlab-cues-0.1.0.tgz`](https://github.com/stoatworks-labs/companion-module-qlab-cues/releases/download/v0.1.0/qlab-cues-0.1.0.tgz) — npm package, 58 KB
+- [`qlab-cues-0.1.1.tgz`](https://github.com/stoatworks-labs/companion-module-qlab-cues/releases/download/v0.1.1/qlab-cues-0.1.1.tgz) — npm package, 58 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-qlab-cues/releases](https://github.com/stoatworks-labs/companion-module-qlab-cues/releases).
 
